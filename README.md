@@ -1,5 +1,14 @@
 ## Hi there 👋
 
+I am a Full Stack MERN developer. Focused mainly on Backend Development using Node JS.
+
+I work mostly on Node JS, Express JS, APIs, MySQL, RabbitMQ
+
+I have real-time hands on experience working with systems involving IoT data processing, Billing modules, Device controls, Managing balance and recharge for IoT devices, cron jobs and more. 
+
+Tech Stack : Node js| Express js| MySQL | RabbitMQ 
+            React Js | CSS [working knowledge]
+
 <!--
 **krupa-r-47/krupa-r-47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
